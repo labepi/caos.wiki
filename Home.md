@@ -21,6 +21,6 @@ O projeto CAOS (Computer Architecture and Organization Simulations) busca propor
 
 Os projetos desenvolvidos até o momento são:
 
-* [MIPS Single Cycle](https://github.com/iagoggurgel/MIPSasmExamples/wiki/MIPS32-Simulations#mips-32-bits-single-cycle)
-* [MIPS Multicycle](https://github.com/iagoggurgel/MIPSasmExamples/wiki/MIPS32-Simulations#mips-32-bits-multicycle)
-* [MIPS Pipeline](https://github.com/iagoggurgel/MIPSasmExamples/wiki/MIPS32-Simulations#mips-32-bits-pipeline)
+* [MIPS Single Cycle](https://github.com/labepi/caos/wiki/MIPS32-Simulations#mips-32-bits-single-cycle)
+* [MIPS Multicycle](https://github.com/labepi/caos/wiki/MIPS32-Simulations#mips-32-bits-multicycle)
+* [MIPS Pipeline](https://github.com/labepi/caos/wiki/MIPS32-Simulations#mips-32-bits-pipeline)
