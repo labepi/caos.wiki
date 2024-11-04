@@ -1,4 +1,4 @@
-As simulações da arquitetura do MIPS32 tem o propósito didático de: apresentar as informações internas do microprocessador em nível de sinais digitais. Utilizando o software "REFLOGISIM", foram obtidos simuladores bastante próximos da arquitetura explorada por Patterson e Hennessy (2013). É importante ressaltar que no software "REFLOGISIM", cada componente (ULA, Banco de Registradores, Unidade de Controle) criado pelo autor podem ser acessados para sua visão interna, permitindo assim uma visão muito mais completa do nível de hardware de um microprocessador.
+As simulações da arquitetura do MIPS32 tem o propósito didático de: apresentar as informações internas do microprocessador em nível de sinais digitais. Utilizando o software Logisim-Evolution, foram obtidos simuladores bastante próximos da arquitetura explorada por Patterson e Hennessy (2013). É importante ressaltar que no software Logisim-Evolution, cada componente (ULA, Banco de Registradores, Unidade de Controle) criado pelo autor podem ser acessados para sua visão interna, permitindo assim uma visão muito mais completa do nível de hardware de um microprocessador.
 
 
 ## MIPS 32 Bits Single Cycle
